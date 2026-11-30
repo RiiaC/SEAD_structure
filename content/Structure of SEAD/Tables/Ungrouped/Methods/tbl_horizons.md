@@ -2,16 +2,16 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Ungrouped/Methods/tbl_horizons.md
 created: 2026-07-24T09:34:41.136Z
-modified: 2026-09-24T05:44:40.829Z
-published: 2026-09-24T05:44:40.829Z
+modified: 2026-11-30T14:17:24.334Z
+published: 2026-11-30T14:17:24.334Z
 table_name: tbl_horizons
 primary_key: "[[horizon_id]]"
-foreign_keys:
-  - "[[method_id]]"
 columns:
   - "[[date_updated]]"
   - "[[description]]"
   - "[[horizon_name]]"
+foreign_keys:
+  - "[[method_id]]"
 connected_tables:
   - "[[tbl_methods]]"
 ---

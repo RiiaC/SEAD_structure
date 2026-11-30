@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Contacts Domain/tbl_contacts.md
 created: 2026-07-24T09:34:41.526Z
-modified: 2026-11-16T10:43:36.394Z
-published: 2026-11-16T10:43:36.394Z
+modified: 2026-11-30T13:05:02.676Z
+published: 2026-11-30T13:05:02.676Z
 table_name: tbl_contacts
 primary_key: "[[contact_id]]"
 columns:

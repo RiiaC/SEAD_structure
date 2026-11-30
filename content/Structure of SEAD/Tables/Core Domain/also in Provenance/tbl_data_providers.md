@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/also in Provenance/tbl_data_providers.md
 created: 2026-10-27T14:00:49.180Z
-modified: 2026-11-13T16:26:05.345Z
-published: 2026-11-13T16:26:05.345Z
+modified: 2026-11-30T13:02:34.260Z
+published: 2026-11-30T13:02:34.260Z
 table_name: tbl_data_providers
 primary_key: "[[data_provider_id]]"
 columns:
@@ -16,14 +16,14 @@ columns:
   - "[[data_provider_uuid]]"
   - "[[notes]]"
   - "[[url]]"
-connected_tables:
-  - "[[tbl_contacts]]"
-  - "[[tbl_dataset_submission_types]]"
-  - "[[tbl_datasets]]"
 foreign_keys:
   - "[[contact_id]]"
   - "[[dataset_id]]"
   - "[[submission_type_id]]"
+connected_tables:
+  - "[[tbl_contacts]]"
+  - "[[tbl_dataset_submission_types]]"
+  - "[[tbl_datasets]]"
 required: Yes
 role: lookup
 domain:
