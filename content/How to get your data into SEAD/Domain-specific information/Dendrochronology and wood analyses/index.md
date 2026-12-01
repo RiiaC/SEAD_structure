@@ -3,8 +3,8 @@ publish: true
 permalink: /How to get your data into SEAD/Domain-specific information/Dendrochronology and wood analyses/index.md
 title: Dendrochronology and wood analyses
 created: 2026-07-24T09:34:19.199Z
-modified: 2026-09-24T05:44:37.730Z
-published: 2026-09-24T05:44:37.730Z
+modified: 2026-12-01T08:12:25.982Z
+published: 2026-12-01T08:12:25.982Z
 ---
 
 ![[images/SEAD logo.png]]

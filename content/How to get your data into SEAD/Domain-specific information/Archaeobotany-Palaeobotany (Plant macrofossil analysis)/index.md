@@ -3,8 +3,8 @@ publish: true
 permalink: /How to get your data into SEAD/Domain-specific information/Archaeobotany-Palaeobotany (Plant macrofossil analysis)/index.md
 title: Archaeobotany/Palaeobotany (Plant macrofossil analysis)
 created: 2026-07-24T09:34:19.185Z
-modified: 2026-09-24T05:44:37.713Z
-published: 2026-09-24T05:44:37.713Z
+modified: 2026-12-01T08:11:57.989Z
+published: 2026-12-01T08:11:57.989Z
 ---
 
 ![[images/SEAD logo.png]]
