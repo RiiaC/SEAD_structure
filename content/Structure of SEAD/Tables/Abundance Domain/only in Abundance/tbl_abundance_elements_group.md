@@ -2,16 +2,16 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Abundance Domain/only in Abundance/tbl_abundance_elements_group.md
 created: 2026-11-11T15:09:13.417Z
-modified: 2026-11-11T16:06:22.087Z
-published: 2026-11-11T16:06:22.087Z
+modified: 2026-12-03T08:12:07.923Z
+published: 2026-12-03T08:12:07.923Z
 table_name: tbl_abundance_elements_group
 primary_key: "[[abundance_element_group_id]]"
 columns:
   - "[[abundance_element_group_name]]"
-connected_tables:
 foreign_keys:
-role: classifier
+connected_tables:
 required: No
+role: classifier
 domain: abundance
 ---
 
@@ -19,4 +19,4 @@ domain: abundance
 
 A new table created autumn 2026
 
-- [ ] Add the columns and connections as soon as you have access
+- [ ] Add the columns and connections as soon as you find out what they are

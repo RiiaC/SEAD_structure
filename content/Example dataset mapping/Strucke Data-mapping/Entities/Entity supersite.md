@@ -2,14 +2,14 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity supersite.md
 created: 2026-09-15T10:31:11.864Z
-modified: 2026-11-12T08:31:05.254Z
-published: 2026-11-12T08:31:05.254Z
+modified: 2026-11-13T17:02:00.845Z
+published: 2026-11-13T17:02:00.845Z
 Entity_Name: supersite
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
 Public_ID:
 columns:
-  - "[[author]]"
+  - "[[Example dataset mapping/Strucke Data-mapping/columns/author]]"
   - "[[context_id]]"
   - "[[context_type]]"
   - "[[journal]]"
