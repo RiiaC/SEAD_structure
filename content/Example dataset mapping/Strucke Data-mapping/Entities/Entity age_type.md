@@ -2,18 +2,15 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity age_type.md
 created: 2026-12-03T08:43:06.566Z
-modified: 2026-12-03T08:45:36.237Z
-published: 2026-12-03T08:45:36.237Z
+modified: 2026-12-03T09:17:27.765Z
+published: 2026-12-03T09:17:27.765Z
 Entity_Name: age_type
 Type:
 Source_entity: age_type_id
 Public_ID:
 columns:
 Target_Entity:
-Local_Keys:
-  - 
-  - 
-  - 
+Local_Keys: []
 Remote_Keys:
 SEAD_table:
 status: needs creating
