@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity abundance_modifications.md
 created: 2026-07-24T09:34:07.931Z
-modified: 2026-09-24T05:44:36.862Z
-published: 2026-09-24T05:44:36.862Z
+modified: 2026-12-04T07:57:05.354Z
+published: 2026-12-04T07:57:05.354Z
 Entity_Name: abundance_modifications
 Type: Data (Derived)
 Public_ID: "[[abundance_modification_id]]"
@@ -17,6 +17,8 @@ status: error_to_solve
 ---
 
 > [!info] the table Tom suggested, on 2026-02-19, to use for the [[C. Biological Age]], as it is a characteristic of the bone being sampled
+
+> [!warning] However, on 2026-12-04 I notieced [[tbl_activity_types]], which may be a better fit! I have sent Tom and Victoria a note about the newly noticed table.
 
 - [x] create a data-derived entity for abundance\_modifications, and add the column biological\_age
 - [ ] join it to the [[Example dataset mapping/AFL Radiocarbon Data mapping/Entity modification_types]] where biological age = modification\_type\_name _(this attempted 2026-04-22, but ran into errors--Roger is looking into them)_
