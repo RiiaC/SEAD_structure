@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity site_property.md
 created: 2026-09-15T10:31:11.835Z
-modified: 2026-10-21T07:17:55.128Z
-published: 2026-10-21T07:17:55.128Z
+modified: 2026-12-07T05:56:03.476Z
+published: 2026-12-07T05:56:03.476Z
 Entity_Name: site
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
@@ -42,6 +42,9 @@ extra_columns:
 
 > [!note]   This entity requires a "unnest" function
 > Some sites had multiple [[lämningsnummer]] and [[uppdragsnummer]] so they have been split in  [[Entity supersite]] into multiple columns each before coming to this table. now it is necessary to make multiple rows of them
+
+> [!question] From the group chat with Roger and Rebecka 2026-10-22, 07:49:
+>  - \[ ] Fix `site_property` linking: Decide how to make the property-type mapping available when the FK runs, or restructure the relationship to link after unnesting. The current extra-column formula depends on `property_type`, which is created by unnesting, so `property_type_id` is unavailable at the earlier link step.
 
 ## unnest
 
