@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity feature.md
 created: 2026-09-18T08:09:42.978Z
-modified: 2026-11-12T08:31:05.126Z
-published: 2026-11-12T08:31:05.126Z
+modified: 2026-12-08T10:24:00.272Z
+published: 2026-12-08T10:24:00.272Z
 Entity_Name: features
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"

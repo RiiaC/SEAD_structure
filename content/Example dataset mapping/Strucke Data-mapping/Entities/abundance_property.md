@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/abundance_property.md
 created: 2026-12-03T08:37:59.457Z
-modified: 2026-12-03T08:43:06.630Z
-published: 2026-12-03T08:43:06.630Z
+modified: 2026-12-08T10:23:46.004Z
+published: 2026-12-08T10:23:46.004Z
 Entity_Name: abundance_property
 Type:
 Source_entity:
