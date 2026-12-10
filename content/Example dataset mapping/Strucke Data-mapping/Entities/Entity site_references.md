@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity site_references.md
 created: 2026-09-15T10:31:11.842Z
-modified: 2026-11-12T08:31:50.462Z
-published: 2026-11-12T08:31:50.462Z
+modified: 2026-12-10T09:43:03.772Z
+published: 2026-12-10T09:43:03.772Z
 Entity_Name: site_references
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
@@ -16,11 +16,11 @@ Local_Keys:
   - "[[site_key]]"
 Remote_Keys:
   - "[[site_key]]"
-SEAD_table: "[[tbl_site_references]]"
-status: outstanding_question
 Target_Entity_2: "[[Entity citation]]"
 Local_Keys_2: "[[full_reference]]"
 Remote_Keys_2: "[[full_reference]]"
+SEAD_table: "[[tbl_site_references]]"
+status: outstanding_question
 ---
 
 > [!info] This entity compiles a unique list of the references cited in the dataset and matches each to their site(s)
