@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity dating_material.md
 created: 2026-09-15T10:31:11.713Z
-modified: 2026-11-12T08:31:05.102Z
-published: 2026-11-12T08:31:05.102Z
+modified: 2026-12-10T09:22:55.758Z
+published: 2026-12-10T09:22:55.758Z
 Entity_Name: dating_material
 Type: Data (Derived)
 Source_entity: "[[Entity superabundance]]"
@@ -18,11 +18,11 @@ Local_Keys:
   - element_name
 Remote_Keys:
   - element_name
-SEAD_table: "[[tbl_dating_material]]"
-status: outstanding_question
 Target_Entity_2: "[[Z_Not_plotted/original Strucke Data mapping/Entity geochronology|Entity geochronology]]"
 Local_Keys_2: "[[unique_row_identifer]]"
 Remote_Keys_2: "[[unique_row_identifer]]"
+SEAD_table: "[[tbl_dating_material]]"
+status: outstanding_question
 ---
 
 > [!info] the "material" column of the Strucke data contains information about the material dated, such as "trakol", or "ben".

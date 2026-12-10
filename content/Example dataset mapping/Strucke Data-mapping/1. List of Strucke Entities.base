@@ -16,8 +16,10 @@ views:
       - Target_Entity
       - Local_Keys
       - Remote_Keys
-    sort: []
+    sort:
+      - property: status
+        direction: DESC
     columnSize:
-      note.status: 105
+      note.status: 172
   - type: cards
     name: View
