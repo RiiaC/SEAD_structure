@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity submission.md
 created: 2026-12-03T08:21:41.090Z
-modified: 2026-12-03T08:37:24.664Z
-published: 2026-12-03T08:37:24.664Z
+modified: 2026-12-11T09:51:25.943Z
+published: 2026-12-11T09:51:25.943Z
 Entity_Name: submission
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -12,7 +12,7 @@ columns:
   - "[[data_provider_id]]"
   - "[[submission_name]]"
   - "[[submission_state_id]]"
-Target_Entity:
+Target_Entity: "[[Entity data_provider]]"
 Local_Keys: []
 Remote_Keys:
 SEAD_table: "[[tbl_submissions]]"
@@ -37,20 +37,42 @@ status: outstanding_question
 > - Target: data\_provider
 > - Target: submission\_state (not in project)
 
-- [ ] What does "Target: submission\_state (not in project)" mean in terms of what we set up?
-- [ ] Note that  doesn't appear in https://humlab-sead.github.io/sead-schema/tables/tbl\_submissions.html as of 2026-12-03, but required by the SEAD target model for [[tbl_submissions]]
-- [ ] When I created this one, I had thought to make it derived from [[Example dataset mapping/Strucke Data-mapping/Entities/Entity dataset|Entity dataset]], but seem to have accidentally selected [[tbl_dataset_submisssions]] instead. What should it be derived from?
+- [ ] Question about text in the target model introduction that appears when creating this entity: What does "Target: submission\_state (not in project)" mean in terms of what we set up here?
+- [ ] fill in the rest of this information
+- [ ] note: using ful url of the github issue. Change if we decide we want another form
 
-# YAML as of 2026-12-03
+![[images/tbl_submissions schema.png|500]]
+
+# YAML as of 2026-12-11
 
 ````
 name: submission
-type: entity
+type: fixed
 system_id: system_id
 keys: []
-columns: []
+columns:
+  - submission_state_id
+  - biblio_id
+  - upload_date
+  - submission_date
+  - submission_identifier
+  - issue_identifier
+  - author
+  - notes
+  - data_provider_id
 public_id: submission_id
-source: dataset_submissions
+values:
+  - - 1
+    - null
+    - null
+    - null
+    - null
+    - '2026-08-12'
+    - null
+    - https://github.com/humlab-sead/sead_change_control/issues/409
+    - null
+    - null
+    - null
 ```
 
 ````

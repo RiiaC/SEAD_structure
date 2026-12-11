@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/also in Provenance/tbl_submissions.md
 created: 2026-11-13T16:47:54.146Z
-modified: 2026-12-11T05:53:22.570Z
-published: 2026-12-11T05:53:22.570Z
+modified: 2026-12-11T09:59:36.684Z
+published: 2026-12-11T09:59:36.684Z
 table_name: tbl_submissions
 primary_key: "[[submission_id]]"
 columns:
@@ -29,3 +29,4 @@ domain:
 ---
 
 > [!abstract] Metadata that groups datasets delivered by one data provider.
+> Stores submission metadata and links each submission to its data provider.

@@ -2,9 +2,9 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity data_provider.md
 created: 2026-10-27T11:56:04.629Z
-modified: 2026-11-02T14:26:50.649Z
-published: 2026-11-02T14:26:50.649Z
-Entity_Name: data_provider
+modified: 2026-12-11T09:52:15.896Z
+published: 2026-12-11T09:52:15.896Z
+Entity_Name: data_providers
 Type:
 Source_entity:
 Public_ID: data_provider_id
@@ -48,4 +48,8 @@ values:
     - null
 
 ```
+
+> [!info]
+
+# YAML as of 2026-12-11
 ````
