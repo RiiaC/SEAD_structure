@@ -2,12 +2,12 @@
 publish: true
 permalink: /Structure of SEAD/Columns/national_site_identifier.md
 created: 2026-07-24T09:34:40.108Z
-modified: 2026-10-02T09:16:36.430Z
-published: 2026-10-02T09:16:36.430Z
-column_name: national_site_identifier
-data_type: character varying
+modified: 2026-12-10T13:53:30.010Z
+published: 2026-12-10T13:53:30.010Z
 connected_tables:
   - "[[tbl_sites]]"
+column_name: national_site_identifier
+data_type: character varying
 ---
 
 A unique identifier assigned to the site by the national authority.

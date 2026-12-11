@@ -2,19 +2,18 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/also in Spatial/tbl_site_locations.md
 created: 2026-07-24T09:34:41.288Z
-modified: 2026-11-16T10:14:33.049Z
-published: 2026-11-16T10:14:33.049Z
+modified: 2026-12-10T13:54:45.043Z
+published: 2026-12-10T13:54:45.043Z
 table_name: tbl_site_locations
 primary_key: "[[site_location_id]]"
 columns:
   - "[[date_updated]]"
-connected_tables:
-  - "[[tbl_locations]]"
-  - "[[tbl_sites]]"
 foreign_keys:
   - "[[location_id]]"
   - "[[site_id]]"
+connected_tables:
   - "[[tbl_locations]]"
+  - "[[tbl_sites]]"
 required: Yes
 role: bridge
 domain:
