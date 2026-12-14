@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity submission.md
 created: 2026-12-03T08:21:41.090Z
-modified: 2026-12-11T09:51:25.943Z
-published: 2026-12-11T09:51:25.943Z
+modified: 2026-12-14T08:52:21.895Z
+published: 2026-12-14T08:52:21.895Z
 Entity_Name: submission
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -18,6 +18,8 @@ Remote_Keys:
 SEAD_table: "[[tbl_submissions]]"
 status: outstanding_question
 ---
+
+.
 
 > [!info] Target model requirements
 > **Role:** fact
