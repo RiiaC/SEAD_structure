@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Ungrouped/Sample/tbl_sample_description_types.md
 created: 2026-07-24T09:34:41.353Z
-modified: 2026-12-15T07:18:08.312Z
-published: 2026-12-15T07:18:08.312Z
+modified: 2026-12-15T14:26:34.284Z
+published: 2026-12-15T14:26:34.284Z
 table_name: tbl_sample_description_types
 primary_key: "[[sample_description_type_id]]"
 columns:
@@ -35,6 +35,6 @@ domain:
 
 > [!abstract] Needs to be added for the Radiocarbon data set:
 
-| sample\_description\_type\_id | type name      | description                                                               |
-| -------------------------- | -------------- | ------------------------------------------------------------------------- |
-|                            | Biological Age | The (infered) age or development stage of the animal whose bone was dated |
+| sample\_description\_type\_id | type name      | description                                                                                      |
+| -------------------------- | -------------- | ------------------------------------------------------------------------------------------------ |
+|                            | Biological Age | The (inferred) age or development stage of the animal whose bone was dated or otherwise analysed |

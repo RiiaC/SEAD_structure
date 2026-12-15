@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity geochronology.md
 created: 2026-07-24T09:34:07.966Z
-modified: 2026-10-02T09:26:54.705Z
-published: 2026-10-02T09:26:54.705Z
+modified: 2026-12-15T14:04:39.155Z
+published: 2026-12-15T14:04:39.155Z
 Entity_Name: geochronology
 Type: Data (Derived)
 Public_ID: "[[geochron_id]]"
@@ -23,5 +23,18 @@ status: needs creating
 > - [[L. to 1σ]]
 > - [[M.from 2σ]]
 > - [[N.to 2σ]]
+
+> [!abstract] Target model requirements
+> **Role:** fact
+> **Description:** Absolute or chronology dating observation linked to an analysis entity and optionally to a dating laboratory; Arbodat chronology/lab dating facts map here even when the project-local entity is named `dating`.
+> **Target table:** `tbl_geochronology`
+> Required columns
+>
+> - `analysis_entity_id`
+> - `lab_number`
+>
+> Required links
+>
+> - Target: analysis\_entity
 
 ![[images/Entity Geochronology schema.png]]

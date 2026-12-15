@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity activity_type.md
 created: 2026-12-15T07:18:20.185Z
-modified: 2026-12-15T08:46:28.200Z
-published: 2026-12-15T08:46:28.200Z
+modified: 2026-12-15T14:34:56.165Z
+published: 2026-12-15T14:34:56.165Z
 Entity_Name: " activity_type"
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -23,16 +23,16 @@ status:
 
 # suggestion for putting AFL biological age data into [[tbl_activity_types]]
 
-| [[activity_type_id]] | [[activity_type]] | [[description]]                                                          |     |
-| -------------------- | ----------------- | ------------------------------------------------------------------------ | --- |
-| (needs creating)     | nd                | the biological age (at time of death) was not determined for this animal |     |
-| (needs creating)     | 0-3 m             | the bioloical age (at time of death) for the animal was 0-3 months       |     |
-| (needs creating)     | 3-10 m            | the bioloical age (at time of death) for the animal was 3-10 months      |     |
-| (needs creating)     | subadult          | the bioloical age (at time of death) for the animal was "sub adult"      |     |
-| (needs creating)     | adult             | the bioloical age (at time of death) for the animal was "adult"          |     |
-| (needs creating)     | juvenile          | the bioloical age (at time of death) for the animal was "juvenile"       |     |
+| [[activity_type_id]] | [[activity_type]] | [[description]]                                                          |
+| -------------------- | ----------------- | ------------------------------------------------------------------------ |
+| (needs creating)     | nd                | the biological age (at time of death) was not determined for this animal |
+| (needs creating)     | 0-3 m             | the bioloical age (at time of death) for the animal was 0-3 months       |
+| (needs creating)     | 3-10 m            | the bioloical age (at time of death) for the animal was 3-10 months      |
+| (needs creating)     | subadult          | the bioloical age (at time of death) for the animal was "sub adult"      |
+| (needs creating)     | adult             | the bioloical age (at time of death) for the animal was "adult"          |
+| (needs creating)     | juvenile          | the bioloical age (at time of death) for the animal was "juvenile"       |
 
-![[Pasted image 20261215094235.png|500]]
+![[images/activity types schema.png|500]]
 
 > [!abstract] Target model requirements
 > Role: classifier
