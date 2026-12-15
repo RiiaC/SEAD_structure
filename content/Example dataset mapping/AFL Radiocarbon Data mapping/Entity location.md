@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity location.md
 created: 2026-07-24T09:34:07.968Z
-modified: 2026-09-24T05:44:36.875Z
-published: 2026-09-24T05:44:36.875Z
+modified: 2026-12-15T16:22:03.830Z
+published: 2026-12-15T16:22:03.830Z
 Entity_Name: location
 Type: Excel File(OpenPyXL)
 Public_ID: "[[location_id]]"
@@ -15,6 +15,6 @@ SEAD_table: "[[tbl_locations]]"
 status: complete
 ---
 
-Since I had already compiled the location information into the locations sheet of the radiocarbon\_Glykou\_etal\_2021\_input.xlsx this entity accesses that sheet and imports the columns. In addition the entity is linked to the location\_type entity through their common locaiton\_type\_id columns.
+> [!note] Since I had already compiled the location information into the locations sheet of the radiocarbon\_Glykou\_etal\_2021\_input.xlsx this entity accesses that sheet and imports the columns. In addition the entity is linked to the location\_type entity through their common locaiton\_type\_id columns.
 
 ![[images/Entity location schema.png]]

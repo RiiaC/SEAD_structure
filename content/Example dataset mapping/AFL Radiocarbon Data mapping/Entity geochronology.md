@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity geochronology.md
 created: 2026-07-24T09:34:07.966Z
-modified: 2026-12-15T14:04:39.155Z
-published: 2026-12-15T14:04:39.155Z
+modified: 2026-12-15T16:55:16.004Z
+published: 2026-12-15T16:55:16.004Z
 Entity_Name: geochronology
 Type: Data (Derived)
 Public_ID: "[[geochron_id]]"
@@ -17,6 +17,8 @@ status: needs creating
 > - [[F. BP]] this corresponds to [[age]]
 > - [[G. ±]]  this corresponds to both [[error_older]] and [[error_younger]]
 > - [[H. δ13C]]  this corresponds to [[delta_13c]]
+>
+>   # The rest of these probably go in another table
 > - [[I. R(t)]] **I am not certain if this already has a SEAD equivalent**
 > - [[J. ±]]  This is also a description of error, but this time of the R(t) value
 > - [[K. from 1σ]]

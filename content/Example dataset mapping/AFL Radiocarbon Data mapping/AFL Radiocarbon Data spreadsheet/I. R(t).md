@@ -4,12 +4,12 @@ permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Radiocarbon
 aliases:
   - I.
 created: 2026-07-24T09:34:08.095Z
-modified: 2026-10-02T09:16:35.426Z
-published: 2026-10-02T09:16:35.426Z
+modified: 2026-12-15T16:43:07.085Z
+published: 2026-12-15T16:43:07.085Z
 example_data:
   - "111"
-  - "193"
   - "190"
+  - "193"
 ---
 
 > [!info] Column I. Reservoir offset, or R(t)
