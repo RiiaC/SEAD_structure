@@ -2,13 +2,13 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity abundances.md
 created: 2026-07-24T09:34:07.925Z
-modified: 2026-10-02T09:19:21.172Z
-published: 2026-10-02T09:19:21.172Z
+modified: 2026-12-15T11:29:09.931Z
+published: 2026-12-15T11:29:09.931Z
 Entity_Name: abundances
 Type: Data (Derived)
 Public_ID: "[[abundance_id]]"
 Target_Entity: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity abundance_element|Entity abundance_element]]"
-Target_Entity_2: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa_tree_master|Entity taxa_tree_master]]"
+Target_Entity_2: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa|Entity taxa]]"
 Local_Keys_2: "[[taxon_id]]"
 SEAD_table: "[[tbl_abundances]]"
 status: error_to_solve

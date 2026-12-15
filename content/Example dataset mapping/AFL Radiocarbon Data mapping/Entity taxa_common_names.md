@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa_common_names.md
 created: 2026-07-24T09:34:08.035Z
-modified: 2026-12-15T09:14:06.557Z
-published: 2026-12-15T09:14:06.557Z
+modified: 2026-12-15T11:29:09.952Z
+published: 2026-12-15T11:29:09.952Z
 Entity_Name: taxa_common_names
 Type: Fixed Values
 Public_ID: "[[taxon_common_name_id]]"
-Target_Entity: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa_tree_master]]"
+Target_Entity: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa]]"
 Local_Keys:
   - "[[taxon_id]]"
 Remote_Keys: system_id

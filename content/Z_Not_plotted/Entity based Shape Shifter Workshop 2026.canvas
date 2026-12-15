@@ -1,7 +1,7 @@
 {
 	"nodes":[
 		{"id":"6b2a4a20470ccbf1","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity physical_samples.md","x":-479,"y":383,"width":400,"height":378,"color":"#eb0000"},
-		{"id":"4c5a88c5bcd535f7","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa_tree_master.md","x":-393,"y":-102,"width":428,"height":363,"color":"#3a9419"},
+		{"id":"4c5a88c5bcd535f7","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity taxa.md","x":-393,"y":-102,"width":428,"height":363,"color":"#3a9419"},
 		{"id":"6cfce068a6a6a746","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity abundances.md","x":168,"y":-41,"width":400,"height":379,"color":"#39eae7"},
 		{"id":"aede977ec5b6ea3c","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity abundance_element.md","x":670,"y":-102,"width":400,"height":261,"color":"#39eae7"},
 		{"id":"a8aa6459d56eec30","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity sample_groups.md","x":-883,"y":-90,"width":362,"height":376,"color":"#eca351"},
