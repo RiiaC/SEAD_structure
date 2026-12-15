@@ -3,8 +3,8 @@ publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Carbon data spreadsheet/index.md
 title: Carbon data spreadsheet
 created: 2026-07-24T09:34:08.134Z
-modified: 2026-09-24T05:44:36.759Z
-published: 2026-09-24T05:44:36.759Z
+modified: 2026-12-15T13:16:33.224Z
+published: 2026-12-15T13:16:33.224Z
 ---
 
 This folder describes the contents of the carbon data spreadsheet from the AFL Radiocarbon Dataset.
@@ -12,7 +12,7 @@ This folder describes the contents of the carbon data spreadsheet from the AFL R
 | Column name              | corresponding entity                                                                                      | SEAD column                                                                          | Description                                                                                                                                                                                                  |
 | ------------------------ | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | A.  Group                | [[Example dataset mapping/AFL Radiocarbon Data mapping/Entity sample_groups\|Entity sample_groups]]       | [[sample_group_name]]                                                                | A categorical label used to organise individual bones and all associated analyses (isotopes, radiocarbon dating, and aDNA) into meaningful sets.                                                             |
-| B.  Isotope lab number   | [[Example dataset mapping/AFL Radiocarbon Data mapping/Entity physical_samples\|Entity physical_samples]] |                                                                                      | A unique identifier assigned by the isotope laboratory.                                                                                                                                                      |
+| B.  Isotope lab number   | [[Example dataset mapping/AFL Radiocarbon Data mapping/Entity sample\|Entity physical_samples]] |                                                                                      | A unique identifier assigned by the isotope laboratory.                                                                                                                                                      |
 | C.  Radiocarbon Lab nr   | [[Entity sample_alt_refs]]                                                                                | where [[alt_ref_type]] =  3 = Lab Number                                             | The laboratory identifier for radiocarbon dating samples, assigned by the lab where the analysis was performed. The corresponding radiocarbon results are provided in a separate spreadsheet.                |
 | D.  DNA lab nr           | [[Entity sample_alt_refs]]                                                                                | where [[alt_ref_type]] =  DNA Lab Number                                             | A unique identifier assigned by the respective ancient DNA (aDNA) lab. The actual aDNA data are on a separate spreadsheet.                                                                                   |
 | E.  GenBank accession nr | [[Entity sample_alt_refs]]                                                                                | where [[alt_ref_type]] =  GenBank Lab Number                                         | An identifier for sequences stored in GenBank.                                                                                                                                                               |

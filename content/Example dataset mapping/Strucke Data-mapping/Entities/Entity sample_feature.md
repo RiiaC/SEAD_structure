@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity sample_feature.md
 created: 2026-09-21T05:22:14.834Z
-modified: 2026-09-24T05:44:37.395Z
-published: 2026-09-24T05:44:37.395Z
+modified: 2026-12-15T13:16:33.325Z
+published: 2026-12-15T13:16:33.325Z
 Entity_Name: sample_feature
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
@@ -12,7 +12,7 @@ columns:
   - "[[lab_id]]"
   - "[[physical_sample_key]]"
   - "[[unique_row_identifer]]"
-Target_Entity: "[[Entity sample]]"
+Target_Entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity sample]]"
 Local_Keys:
   - "[[physical_sample_key]]"
 Remote_Keys:

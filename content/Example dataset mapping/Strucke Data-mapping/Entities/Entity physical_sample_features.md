@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity physical_sample_features.md
 created: 2026-09-15T10:31:11.786Z
-modified: 2026-09-24T05:44:37.366Z
-published: 2026-09-24T05:44:37.366Z
+modified: 2026-12-15T13:16:33.306Z
+published: 2026-12-15T13:16:33.306Z
 Entity_Name: physical_sample_features
 Type:
 Public_ID: "[[physical_sample_feature_id]]"
-Target_Entity: "[[Entity sample|Entity sample]]"
+Target_Entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity sample|Entity sample]]"
 Local_Keys:
   - fid
 Remote_Keys:

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/also in Spatial/tbl_location_types.md
 created: 2026-07-24T09:34:41.052Z
-modified: 2026-11-16T10:43:52.154Z
-published: 2026-11-16T10:43:52.154Z
+modified: 2026-12-15T12:30:34.686Z
+published: 2026-12-15T12:30:34.686Z
 table_name: tbl_location_types
 primary_key: "[[location_type_id]]"
 columns:
