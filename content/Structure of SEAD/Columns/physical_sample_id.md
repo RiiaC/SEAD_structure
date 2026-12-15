@@ -2,10 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Columns/physical_sample_id.md
 created: 2026-07-24T09:34:40.145Z
-modified: 2026-10-02T09:16:36.448Z
-published: 2026-10-02T09:16:36.448Z
-column_name: physical_sample_id
-data_type: integer
+modified: 2026-12-15T07:16:43.619Z
+published: 2026-12-15T07:16:43.619Z
 connected_tables:
   - "[[tbl_analysis_entities]]"
   - "[[tbl_physical_sample_features]]"
@@ -19,6 +17,8 @@ connected_tables:
   - "[[tbl_sample_images]]"
   - "[[tbl_sample_locations]]"
   - "[[tbl_sample_notes]]"
+column_name: physical_sample_id
+data_type: integer
 ---
 
 Identifies the specific physical sample.

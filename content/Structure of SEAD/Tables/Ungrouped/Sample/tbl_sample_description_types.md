@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Ungrouped/Sample/tbl_sample_description_types.md
 created: 2026-07-24T09:34:41.353Z
-modified: 2026-11-16T08:11:19.471Z
-published: 2026-11-16T08:11:19.471Z
+modified: 2026-12-15T07:18:08.312Z
+published: 2026-12-15T07:18:08.312Z
 table_name: tbl_sample_description_types
 primary_key: "[[sample_description_type_id]]"
 columns:

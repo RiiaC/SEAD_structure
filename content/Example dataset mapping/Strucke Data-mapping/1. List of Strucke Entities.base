@@ -17,6 +17,8 @@ views:
       - Local_Keys
       - Remote_Keys
     sort:
+      - property: Entity_Name
+        direction: DESC
       - property: status
         direction: DESC
     columnSize:
