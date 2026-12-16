@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Analysis Domain/tbl_value_types.md
 created: 2026-07-24T09:34:40.915Z
-modified: 2026-11-13T16:34:15.689Z
-published: 2026-11-13T16:34:15.689Z
+modified: 2026-12-16T07:21:25.678Z
+published: 2026-12-16T07:21:25.678Z
 table_name: tbl_value_types
 primary_key: "[[value_type_id]]"
 columns:
@@ -12,12 +12,12 @@ columns:
   - "[[name]]"
   - "[[precision]]"
   - "[[value_type_uuid]]"
-connected_tables:
-  - "[[tbl_data_types]]"
-  - "[[tbl_units]]"
 foreign_keys:
   - "[[data_type_id]]"
   - "[[unit_id]]"
+connected_tables:
+  - "[[tbl_data_types]]"
+  - "[[tbl_units]]"
 required: No
 role: classifier
 domain:
@@ -47,3 +47,5 @@ domain:
 | 16                | NULL        | 19               | Damage treatment    | category  | Type of damage treatment                     |
 | 15                | NULL        | 19               | SNP capture         | category  | Type of SNP capture.                         |
 | 14                | NULL        | 19               | Library preparation | category  | Type of sequence library preparation         |
+
+a
