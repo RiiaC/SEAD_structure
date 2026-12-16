@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-11-12T08:31:05.049Z
-published: 2026-11-12T08:31:05.049Z
+modified: 2026-12-16T06:57:38.038Z
+published: 2026-12-16T06:57:38.038Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -31,7 +31,7 @@ status: complete
 
 | ID Variables             | _(columns to keep as is)_<br>Value Variables | _(columns to unpivot)_<br>Variable Name Column | _(name for the new column containing variable names)_<br>Value Name Column |
 | ------------------------ | -------------------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------- |
-| [[unique_row_identifer]] | [[pMC_value]], [[pMC_error]]                 | [[value_type_name]]                            | [[analysis_value]]]                                                        |
+| [[unique_row_identifer]] | [[pMC_value]], [[pMC_error]]                 | [[value_type_name]]                            | [[analysis_value]]                                                         |
 
 # YAML as of 2026-09-17
 

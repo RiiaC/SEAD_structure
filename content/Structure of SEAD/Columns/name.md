@@ -1,6 +1,9 @@
 ---
-column_name: name
-data_type: character varying
+publish: true
+permalink: /Structure of SEAD/Columns/name.md
+created: 2026-07-24T09:34:40.098Z
+modified: 2026-12-16T07:08:33.176Z
+published: 2026-12-16T07:08:33.176Z
 connected_tables:
   - "[[tbl_ceramics_lookup]]"
   - "[[tbl_dendro_lookup]]"
@@ -12,7 +15,8 @@ connected_tables:
   - "[[tbl_value_type_items]]"
   - "[[tbl_value_types]]"
   - "[[tbl_years_types]]"
-publish: true
+column_name: name
+data_type: character varying
 ---
 
 Name of the ceramic type.

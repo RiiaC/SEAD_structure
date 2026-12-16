@@ -4,11 +4,11 @@ permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Radiocarbon
 aliases:
   - K.
 created: 2026-07-24T09:34:08.110Z
-modified: 2026-10-02T09:16:35.459Z
-published: 2026-10-02T09:16:35.459Z
+modified: 2026-12-16T06:45:12.358Z
+published: 2026-12-16T06:45:12.358Z
 example_data:
-  - "-4744"
   - "-2764"
+  - "-4744"
   - "836"
 ---
 
@@ -17,4 +17,4 @@ example_data:
 
 ![[images/Radiocarbon data column K.png]]
 
-> [!warning] finish filling in this page from here
+> [!warning] SEAD does not store calibrated results, as anyone can calculate them from the raw data.

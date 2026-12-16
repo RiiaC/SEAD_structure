@@ -3,8 +3,8 @@ publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Radiocarbon Data spreadsheet/index.md
 title: Radiocarbon Data spreadsheet
 created: 2026-07-24T09:34:08.100Z
-modified: 2026-12-15T13:16:33.202Z
-published: 2026-12-15T13:16:33.202Z
+modified: 2026-12-16T07:18:06.768Z
+published: 2026-12-16T07:18:06.768Z
 ---
 
 # Welcome to The AFL Radiocarbon Dataset Mapping by spreadsheet section of this web page

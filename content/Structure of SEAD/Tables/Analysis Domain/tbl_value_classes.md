@@ -2,22 +2,22 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Analysis Domain/tbl_value_classes.md
 created: 2026-07-24T09:34:40.911Z
-modified: 2026-11-13T16:34:39.518Z
-published: 2026-11-13T16:34:39.518Z
+modified: 2026-12-16T07:11:02.474Z
+published: 2026-12-16T07:11:02.474Z
 table_name: tbl_value_classes
 primary_key: "[[value_class_id]]"
 columns:
   - "[[description]]"
   - "[[name]]"
   - "[[value_class_uuid]]"
-connected_tables:
-  - "[[tbl_methods]]"
-  - "[[tbl_value_classes]]"
-  - "[[tbl_value_types]]"
 foreign_keys:
   - "[[method_id]]"
   - "[[parent_id]]"
   - "[[value_type_id]]"
+connected_tables:
+  - "[[tbl_methods]]"
+  - "[[tbl_value_classes]]"
+  - "[[tbl_value_types]]"
 required: No
 role: classifier
 domain:
@@ -29,7 +29,7 @@ domain:
 
 # Dendrochronology value classes
 
-| [[value_class_id]] | [[value_type_id]] | [[parent_id]] | name                            | description                                                                                                                                    |
+| [[value_class_id]] | [[value_type_id]] | [[parent_id]] | [[name]]                        | [[description]]                                                                                                                                |
 | ------------------ | ----------------- | ------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1                  | 8                 | NULL          | Tree species                    | Species name of the tree the sample came from.                                                                                                 |
 | 2                  | 1                 | NULL          | Tree rings                      | Number of measured tree rings inferred as years.                                                                                               |
@@ -90,3 +90,14 @@ domain:
 |27|11|NULL|5’ damage|Proportion of T nucleotides (given C nucleotide in reference) at the 5’ end of sequence reads. Representative of damage to DNA due to deamination of cytosines.|
 |26|11|NULL|3’ damage|Proportion of A nucleotides (given G nucleotide in reference) at the 3’ end of sequence reads. Representative of damage to DNA due to deamination of cytosines on complementary strand.|
 |25|7|NULL|Methods metadata download link|Link to methods metadata worksheet (with lab and bioinformatics methods, tools, parameters, etc.).|
+
+# potential Radiocarbon Value classes
+
+| [[value_class_id]] | [[value_type_id]] | [[parent_id]] | [[name]]         | [[description]]                                                                                                                                                    |
+| ------------------ | ----------------- | ------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|                    |                   |               | pMC              | Radiocarbon content of a sample expressed as a percentage of the modern Carbon reference standard.                                                                 |
+|                    |                   |               | pMC uncertainty  | Reported uncertainty associated with the Percent Modern Carbon measurement, expressed in percentage points.                                                        |
+|                    |                   |               | R(t)             | Marine reservoir age. Difference between the apparent radiocarbon age of marine material and contemporaneous terrestrial material, expressed in radiocarbon years. |
+|                    |                   |               | R(t) uncertainty | Reported uncertainty associated with the marine reservoir age, expressed in radiocarbon years.                                                                     |
+|                    |                   |               | ΔR               | Difference between the local marine reservoir age and the reservoir age represented by the marine calibration curve, expressed in radiocarbon years.               |
+|                    |                   |               | ΔR uncertainty   | Reported uncertainty associated with ΔR, expressed in radiocarbon years.                                                                                           |

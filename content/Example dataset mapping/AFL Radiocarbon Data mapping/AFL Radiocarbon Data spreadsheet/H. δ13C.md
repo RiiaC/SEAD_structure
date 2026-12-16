@@ -4,11 +4,11 @@ permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Radiocarbon
 aliases:
   - H.
 created: 2026-07-24T09:34:08.088Z
-modified: 2026-10-02T09:16:35.409Z
-published: 2026-10-02T09:16:35.409Z
+modified: 2026-12-16T06:44:54.678Z
+published: 2026-12-16T06:44:54.678Z
 example_data:
-  - "-16.3"
   - "-14.5"
+  - "-16.3"
   - "-18.8"
 ---
 
