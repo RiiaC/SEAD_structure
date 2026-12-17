@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/also in Provenance/tbl_submissions.md
 created: 2026-11-13T16:47:54.146Z
-modified: 2026-12-11T09:59:36.684Z
-published: 2026-12-11T09:59:36.684Z
+modified: 2026-12-17T12:45:23.871Z
+published: 2026-12-17T12:45:23.871Z
 table_name: tbl_submissions
 primary_key: "[[submission_id]]"
 columns:
@@ -19,7 +19,7 @@ foreign_keys:
 connected_tables:
   - "[[tbl_biblio]]"
   - "[[tbl_datasets]]"
-  - "[[tbl_submission_states]]"
+  - "[[Entity submission_states]]"
   - "[[tbl_submission_tasks]]"
 required: No
 role: fact

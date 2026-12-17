@@ -4,8 +4,8 @@ permalink: /Structure of SEAD/Tables/Core Domain/index.md
 title: Core Domain
 description: The SEAD tables that are mandatory for all datasets
 created: 2026-08-07T09:10:08.776Z
-modified: 2026-11-30T13:50:08.742Z
-published: 2026-11-30T13:50:08.742Z
+modified: 2026-12-17T12:45:23.895Z
+published: 2026-12-17T12:45:23.895Z
 ---
 
 > [!Abstract] The Core Domain should contain all tables that are required for every dataset.
@@ -42,7 +42,7 @@ published: 2026-11-30T13:50:08.742Z
 - [[tbl_project_stages]]
 - [[tbl_project_types]]
 - [[tbl_submissions]]
-- [[tbl_submission_states]]
+- [[Entity submission_states]]
 - [[tbl_submission_tasks]]
 - [[tbl_submission_task_types]]
 
