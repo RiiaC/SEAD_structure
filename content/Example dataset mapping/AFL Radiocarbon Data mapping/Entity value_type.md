@@ -1,25 +1,22 @@
 ---
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity value_type.md
-created: 2026-12-17T06:31:23.596Z
-modified: 2026-12-17T06:34:37.709Z
-published: 2026-12-17T06:34:37.709Z
+created: 2026-12-17T11:22:14.387Z
+modified: 2026-12-17T11:27:08.296Z
+published: 2026-12-17T11:27:08.296Z
 Entity_Name:
 Type:
 Source_entity:
 Public_ID:
 columns:
 Target_Entity:
-Local_Keys:
-  - 
-  - 
-  - 
+Local_Keys: []
 Remote_Keys:
 SEAD_table: "[[tbl_value_types]]"
 status:
 ---
 
-> [!info] Used to clarify the type of data recorded in the [[I. R(t)]] and [[J. ±]] columns, as the base geochronology table doesn't include this sort of information
+> [!info] Used to clarify the type of data recorded in the [[I. R(t)]] and [[J. ±]] columns, as the base geochronology table doesn't include this sort of information. These columns are in years, as intergers, so they are [[value_type_id]] = 5.
 
 > [!abstract] Target model requirements
 > Role: classifier
@@ -30,7 +27,8 @@ status:
 > - base\_type
 > - description
 > - name
->   Required links: No required links.
+>
+> Required links: No required links
 
 # YAML as of 2026-12-17
 

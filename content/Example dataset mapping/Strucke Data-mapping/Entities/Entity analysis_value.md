@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-12-16T06:57:38.038Z
-published: 2026-12-16T06:57:38.038Z
+modified: 2026-12-17T11:19:44.113Z
+published: 2026-12-17T11:19:44.113Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -17,7 +17,7 @@ Local_Keys:
   - "[[unique_row_identifer]]"
 Remote_Keys:
   - "[[unique_row_identifer]]"
-Target_Entity_2: "[[Entity value_class]]"
+Target_Entity_2: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity value_class]]"
 Local_Keys_2: "[[value_type_name]]"
 Remote_Keys_2: "[[name]]"
 SEAD_table: "[[tbl_analysis_values]]"
