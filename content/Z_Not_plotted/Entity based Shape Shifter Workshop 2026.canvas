@@ -15,7 +15,7 @@
 		{"id":"3ebd46e202d8791e","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity dataset.md","x":-110,"y":857,"width":400,"height":228,"color":"#815c32"},
 		{"id":"ce88ab066b8ea0d8","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity dating_material.md","x":1142,"y":201,"width":400,"height":345,"color":"#e6e90a"},
 		{"id":"b11e406f1cb13860","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity geochronology.md","x":643,"y":338,"width":400,"height":274,"color":"#e6e90a"},
-		{"id":"163b13c826d379dc","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity biblio.md","x":409,"y":838,"width":400,"height":266,"color":"#aa3c5d"}
+		{"id":"163b13c826d379dc","type":"file","file":"Example dataset mapping/AFL Radiocarbon Data mapping/Entity citation.md","x":409,"y":838,"width":400,"height":266,"color":"#aa3c5d"}
 	],
 	"edges":[
 		{"id":"744d5ccdd1946d6d","fromNode":"0d33cea3ea1e9e69","fromSide":"left","toNode":"6b2a4a20470ccbf1","toSide":"right","color":"#acef92"},

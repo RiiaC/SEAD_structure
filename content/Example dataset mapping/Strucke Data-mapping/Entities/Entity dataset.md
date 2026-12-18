@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity dataset.md
 created: 2026-09-15T10:31:11.692Z
-modified: 2026-12-07T06:03:12.452Z
-published: 2026-12-07T06:03:12.452Z
+modified: 2026-12-18T09:59:03.345Z
+published: 2026-12-18T09:59:03.345Z
 Entity_Name: dataset
 Type: Fixed Values
 Public_ID: "[[dataset_id]]"
@@ -26,7 +26,7 @@ status: outstanding_question
 >
 > - [ ] check to see if Bruno solved the dataset methods another way, possibly with just a fixed values column somewhere?
 
-- [ ] later, when Sakarias and colleagues publish the paper based on this dataset, it can be added to the citations and linked with the foreign key bibilo\_id for that paper in [[Entity citation|Entity citation]]
+- [ ] later, when Sakarias and colleagues publish the paper based on this dataset, it can be added to the citations and linked with the foreign key bibilo\_id for that paper in [[Example dataset mapping/Strucke Data-mapping/Entities/Entity citation|Entity citation]]
 - [ ] assign:
   - [ ] [[tbl_data_types]]
   - [ ] [[tbl_methods]]

@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/Entity site_references.md
 created: 2026-07-24T09:34:08.031Z
-modified: 2026-10-02T09:16:35.548Z
-published: 2026-10-02T09:16:35.548Z
+modified: 2026-12-18T09:59:03.323Z
+published: 2026-12-18T09:59:03.323Z
 Entity_Name: site_references
 Type: Excel File(OpenPyXL)
 Public_ID: "[[site_reference_id]]"
@@ -12,7 +12,7 @@ Local_Keys:
   - "[[site_id]]"
 Remote_Keys: system_id
 SEAD_table: "[[tbl_site_references]]"
-Target_Entity_2: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity biblio]]"
+Target_Entity_2: "[[Example dataset mapping/AFL Radiocarbon Data mapping/Entity citation]]"
 Local_Keys_2: "[[biblio_id]]"
 Remote_Keys_2: system_id
 status: complete

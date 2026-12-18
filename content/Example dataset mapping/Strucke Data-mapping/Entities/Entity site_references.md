@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity site_references.md
 created: 2026-09-15T10:31:11.842Z
-modified: 2026-12-10T09:43:03.772Z
-published: 2026-12-10T09:43:03.772Z
+modified: 2026-12-18T09:59:03.393Z
+published: 2026-12-18T09:59:03.393Z
 Entity_Name: site_references
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
@@ -16,7 +16,7 @@ Local_Keys:
   - "[[site_key]]"
 Remote_Keys:
   - "[[site_key]]"
-Target_Entity_2: "[[Entity citation]]"
+Target_Entity_2: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity citation]]"
 Local_Keys_2: "[[full_reference]]"
 Remote_Keys_2: "[[full_reference]]"
 SEAD_table: "[[tbl_site_references]]"
