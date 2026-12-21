@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity dataset.md
 created: 2026-09-15T10:31:11.692Z
-modified: 2026-12-18T09:59:03.345Z
-published: 2026-12-18T09:59:03.345Z
+modified: 2026-12-18T14:42:00.500Z
+published: 2026-12-18T14:42:00.500Z
 Entity_Name: dataset
 Type: Fixed Values
 Public_ID: "[[dataset_id]]"
@@ -11,7 +11,7 @@ columns:
   - "[[data_type]]"
   - "[[dataset_name]]"
   - "[[master_set_business_key]]"
-Target_Entity: "[[Entity master_dataset]]"
+Target_Entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity master_dataset]]"
 Local_Keys:
   - "[[master_set_business_key]]"
 Remote_Keys:
@@ -21,7 +21,7 @@ status: outstanding_question
 ---
 
 > [!info] Gives a name to the full dataset, in this case: _Strucke data_
-> Note that SEAD links links a dataset to [[tbl_dataset_masters]], so therefore [[Entity master_dataset]] is also needed
+> Note that SEAD links links a dataset to [[tbl_dataset_masters]], so therefore [[Example dataset mapping/Strucke Data-mapping/Entities/Entity master_dataset]] is also needed
 > Bruno hadn't linked this one to [[tbl_methods]], like I did in [[Entity datasets|my version of this dataset]]
 >
 > - [ ] check to see if Bruno solved the dataset methods another way, possibly with just a fixed values column somewhere?

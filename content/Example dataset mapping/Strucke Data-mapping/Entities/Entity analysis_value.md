@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-12-17T11:19:44.113Z
-published: 2026-12-17T11:19:44.113Z
+modified: 2026-12-18T14:44:27.085Z
+published: 2026-12-18T14:44:27.085Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -12,7 +12,7 @@ columns:
   - "[[pMC_error]]"
   - "[[pMC_value]]"
   - "[[unique_row_identifer]]"
-Target_Entity: "[[Entity analysis_entity]]"
+Target_Entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_entity]]"
 Local_Keys:
   - "[[unique_row_identifer]]"
 Remote_Keys:

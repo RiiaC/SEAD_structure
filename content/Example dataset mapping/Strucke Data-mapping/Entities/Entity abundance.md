@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity abundance.md
 created: 2026-09-15T10:31:11.633Z
-modified: 2026-11-12T08:31:04.960Z
-published: 2026-11-12T08:31:04.960Z
+modified: 2026-12-18T14:44:27.064Z
+published: 2026-12-18T14:44:27.064Z
 Entity_Name: abundance
 Type: Data (Derived)
 Source_entity: "[[Entity superabundance|Entity superabundance]]"
@@ -22,7 +22,7 @@ Local_Keys_2: species_split
 Remote_Keys_2: species_split
 SEAD_table: "[[tbl_abundances]]"
 status: complete
-Target_Entity_3: "[[Entity analysis_entity|Entity analysis_entity]]"
+Target_Entity_3: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_entity|Entity analysis_entity]]"
 Local_Keys_3: unique_row_identifier
 ---
 

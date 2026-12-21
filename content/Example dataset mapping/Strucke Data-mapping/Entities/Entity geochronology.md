@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity geochronology.md
 created: 2026-09-15T10:31:11.739Z
-modified: 2026-12-10T09:24:51.453Z
-published: 2026-12-10T09:24:51.453Z
+modified: 2026-12-18T14:44:27.105Z
+published: 2026-12-18T14:44:27.105Z
 Entity_Name: geochronology
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity supergeochron|Entity supergeochron]]"
@@ -21,7 +21,7 @@ Local_Keys:
   - "[[lab_prefix_raw]]"
 Remote_Keys:
   - "[[extracted_lab_prefix]]"
-Target_Entity_2: "[[Entity analysis_entity]]"
+Target_Entity_2: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_entity]]"
 Local_Keys_2: "[[unique_row_identifer]]"
 Remote_Keys_2: "[[unique_row_identifer]]"
 SEAD_table: "[[tbl_geochronology]]"
