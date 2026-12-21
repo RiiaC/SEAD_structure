@@ -33,7 +33,7 @@ views:
       - property: Entity_Name
         direction: ASC
     columnSize:
-      note.status: 93
+      note.status: 151
       file.name: 192
       note.Entity_Name: 120
       note.Type: 110

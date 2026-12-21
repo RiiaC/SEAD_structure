@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Abundance Domain/only in Abundance/tbl_abundance_elements.md
 created: 2026-07-24T09:34:41.402Z
-modified: 2026-11-30T13:11:00.646Z
-published: 2026-11-30T13:11:00.646Z
+modified: 2026-12-21T08:13:43.907Z
+published: 2026-12-21T08:13:43.907Z
 table_name: tbl_abundance_elements
 primary_key: "[[abundance_element_id]]"
 columns:
@@ -13,6 +13,7 @@ columns:
 foreign_keys:
   - "[[record_type_id]]"
 connected_tables:
+  - "[[tbl_abundance_elements_group]]"
   - "[[tbl_record_types]]"
 required: No
 role: classifier

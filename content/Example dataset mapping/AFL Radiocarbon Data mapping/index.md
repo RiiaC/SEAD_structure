@@ -3,8 +3,8 @@ publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/index.md
 title: AFL Radiocarbon Data mapping
 created: 2026-07-24T09:34:08.046Z
-modified: 2026-12-18T14:37:46.919Z
-published: 2026-12-18T14:37:46.919Z
+modified: 2026-12-21T08:46:53.799Z
+published: 2026-12-21T08:46:53.799Z
 ---
 
 # Welcome to The AFL Radiocarbon Dataset Mapping via SEAD Shape Shifter section of this web page
@@ -20,3 +20,5 @@ This dataset, which was originally submitted prior to the first implementation o
 As of 2026-12-18 the Shape Shifter project has a complet set of entities, and joins needed for this dataset. There are a few things left to do before the data will be ingested to SEAD, but it is getting close:
 
 ![[images/AFL dataset.png]]
+
+- [ ] finish updating the [table of entities](obsidian://open?vault=SEAD_structure_Obsidian\&file=Example%20dataset%20mapping%2FAFL%20Radiocarbon%20Data%20mapping%2Ftable%20of%20entities.base) to show which are complete (and, in the process, fill in missing info from the Shape Shifter project)
