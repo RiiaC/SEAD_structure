@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_entity.md
 created: 2026-09-15T10:31:11.659Z
-modified: 2026-12-15T13:16:33.269Z
-published: 2026-12-15T13:16:33.269Z
+modified: 2026-12-21T13:36:36.968Z
+published: 2026-12-21T13:36:36.968Z
 Entity_Name: analysis_entity
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
@@ -16,11 +16,11 @@ Local_Keys:
   - "[[dataset_name]]"
 Remote_Keys:
   - "[[dataset_name]]"
-SEAD_table: "[[tbl_analysis_entities]]"
-status: complete
 Target_Entity_2: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity sample]]"
 Local_Keys_2: "[[physical_sample_key]]"
 Remote_Keys_2: "[[physical_sample_key]]"
+SEAD_table: "[[tbl_analysis_entities]]"
+status: complete
 extra_columns:
   - "[[dataset_name]]"
 ---

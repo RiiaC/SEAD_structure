@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-12-18T14:44:27.085Z
-published: 2026-12-18T14:44:27.085Z
+modified: 2026-12-21T13:04:00.590Z
+published: 2026-12-21T13:04:00.590Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -28,6 +28,8 @@ status: complete
 > to connect the analysis values reported for percent modern carbon (pMC) and its error to the labels showing which values are the pMC, and which the error
 
 # unnest
+
+The Unnest takes the two columns, [[pMC_value]] and [[pMC_error]] and "unpivots" them to attach the approprite column name to each of the values in these columns, by putting all of the data from both columns into a single [[analysis_value]] column, and attaching to each the appropriate [[value_type_name]] based on its starting column (taking the data in the heading row of each starting column as the name to be assigned to the [[value_type_name]]). The rules to accomplish this are set up thusly:
 
 | ID Variables             | _(columns to keep as is)_<br>Value Variables | _(columns to unpivot)_<br>Variable Name Column | _(name for the new column containing variable names)_<br>Value Name Column |
 | ------------------------ | -------------------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------- |

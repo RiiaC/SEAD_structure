@@ -2,10 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Columns/description.md
 created: 2026-07-24T09:34:39.536Z
-modified: 2026-10-02T09:16:36.165Z
-published: 2026-10-02T09:16:36.165Z
-column_name: description
-data_type: text
+modified: 2026-12-21T13:54:02.837Z
+published: 2026-12-21T13:54:02.837Z
 connected_tables:
   - "[[tbl_activity_types]]"
   - "[[tbl_age_types]]"
@@ -48,6 +46,8 @@ connected_tables:
   - "[[tbl_value_type_items]]"
   - "[[tbl_value_types]]"
   - "[[tbl_years_types]]"
+column_name: description
+data_type: text
 ---
 
 Detailed description of the organism's state during the specified time, such as 'adult' or 'flowering'.
