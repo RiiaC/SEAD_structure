@@ -2,8 +2,8 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Core Domain/tbl_methods.md
 created: 2026-07-24T09:34:41.141Z
-modified: 2026-11-16T12:35:47.441Z
-published: 2026-11-16T12:35:47.441Z
+modified: 2026-12-21T10:25:34.696Z
+published: 2026-12-21T10:25:34.696Z
 table_name: tbl_methods
 primary_key: "[[method_id]]"
 columns:
