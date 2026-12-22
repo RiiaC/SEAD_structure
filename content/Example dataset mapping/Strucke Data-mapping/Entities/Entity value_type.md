@@ -1,0 +1,57 @@
+---
+publish: true
+permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity value_type.md
+created: 2026-12-22T08:21:47.080Z
+modified: 2026-12-22T08:23:50.096Z
+published: 2026-12-22T08:23:50.096Z
+Entity_Name: value_type
+Type: Fixed Values
+Public_ID: value_type_id
+columns:
+  - "[[base_type]]"
+  - "[[description]]"
+  - "[[name]]"
+SEAD_table: "[[tbl_value_types]]"
+status: complete
+---
+
+> [!info] Used to clarify the type of data recorded in the [[Example dataset mapping/Strucke Data-mapping/Entities/Entity value_class|Entity value_class]]
+
+> [!abstract] Target model requirements
+> Role: classifier
+> Description: Value-type definition describing the base storage shape and optional unit for analytical values.
+> Target table: tbl\_value\_types
+> Required columns
+>
+> - base\_type
+> - description
+> - name
+>
+> Required links: No required links
+
+# YAML as of 2026-12-21
+
+````
+name: value_type
+type: fixed
+system_id: system_id
+keys: []
+columns:
+  - base_type
+  - description
+  - name
+public_id: value_type_id
+values:
+  - - 1
+    - null
+    - integer
+    - Marine reservoir age. Difference between the apparent radiocarbon age of marine material and contemporaneous terrestrial material, expressed in radiocarbon years.
+    - R(t)
+  - - 2
+    - null
+    - interger
+    - Reported uncertainty associated with the marine reservoir age, expressed in radiocarbon years.
+    - R(t) error
+
+```
+````

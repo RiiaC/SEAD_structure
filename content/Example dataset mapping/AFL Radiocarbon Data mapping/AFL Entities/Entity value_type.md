@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Entities/Entity value_type.md
 created: 2026-12-17T11:22:14.387Z
-modified: 2026-12-21T13:56:47.923Z
-published: 2026-12-21T13:56:47.923Z
+modified: 2026-12-22T08:24:40.339Z
+published: 2026-12-22T08:24:40.339Z
 Entity_Name: value_type
 Type: Fixed Values
 Public_ID: value_type_id
@@ -15,13 +15,7 @@ SEAD_table: "[[tbl_value_types]]"
 status: complete
 ---
 
-> [!info] Used to clarify the type of data recorded in the [[I. R(t)]] and [[J. ±]] columns
-> These are new types.
->
-> | [[name]]   | [[description]]                                                                                                                                                    | [[base_type]] |
-> | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- |
-> | R(t)       | Marine reservoir age. Difference between the apparent radiocarbon age of marine material and contemporaneous terrestrial material, expressed in radiocarbon years. | interger  |
-> | R(t) error | Reported uncertainty associated with the marine reservoir age, expressed in radiocarbon years.                                                                     | interger  |
+> [!info] Used to clarify the type of data recorded in the [[Example dataset mapping/AFL Radiocarbon Data mapping/AFL Entities/Entity value_class|Entity value_class]]
 
 > [!abstract] Target model requirements
 > Role: classifier
