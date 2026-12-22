@@ -25,5 +25,6 @@ views:
         direction: DESC
     columnSize:
       note.status: 172
+      note.Entity_Name: 258
   - type: cards
     name: View

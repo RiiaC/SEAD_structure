@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity dataset_contact.md
 created: 2026-12-22T11:29:55.330Z
-modified: 2026-12-22T11:45:02.403Z
-published: 2026-12-22T11:45:02.403Z
+modified: 2026-12-22T13:02:28.968Z
+published: 2026-12-22T13:02:28.968Z
 Entity_Name: dataset_contact
 Type: Fixed Values
 Public_ID: dataset_contact_id
@@ -16,11 +16,11 @@ Local_Keys:
   - "[[contact_id]]"
 Remote_Keys:
   - system_id
-SEAD_table: "[[tbl_dataset_contacts]]"
-status: complete
 Target_Entity_2: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity dataset|Entity dataset]]"
 Local_Keys_2: "[[dataset_id]]"
 Remote_Keys_2: system_id
+SEAD_table: "[[tbl_dataset_contacts]]"
+status: complete
 Target_Entity_3: "[[Entity contact_type]]"
 Local_Keys_3: "[[contact_type_id]]"
 Remote_Keys_3: system_id

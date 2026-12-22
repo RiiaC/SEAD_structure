@@ -3,12 +3,12 @@ publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/index.md
 title: Strucke data mapping
 created: 2026-09-15T10:31:11.890Z
-modified: 2026-12-22T11:16:06.851Z
-published: 2026-12-22T11:16:06.851Z
+modified: 2026-12-22T13:06:04.417Z
+published: 2026-12-22T13:06:04.417Z
 ---
 
 > [!info] This folder contains notes from using [my copy of Bruno's Shapeshifter project](https://shape-shifter.sead.se/projects/Brunos_copy_Riia_Strucke_v8) to accomplish the data mapping of the Strucke Radiocarbon data set.
-> This dataset represents the largest available compilation of radiocarbon dates from archaeological contexts in Sweden, comprising 30,301 entries. It was compiled over the course of many years by Ulf Strucke, from published radiocarbon results. The final version of the Strucke dataset, StruckeC14\_Sweden\_v09.xlsx,  was sent to us on 2026-08-14, in conjunction with being [published to Zenodo](https://zenodo.org/records/21932353)  (where the version numbers have started over with v1).
+> This dataset represents the largest available compilation of radiocarbon dates from archaeological contexts in Sweden, comprising 30,301 entries. It was compiled over the course of many years by Ulf Strucke, from published radiocarbon results. The final submitted version of the Strucke dataset, StruckeC14\_Sweden\_v3, was sent to us on 2026-10-28, in conjunction publication [to Zenodo](https://zenodo.org/records/21932353)  (where the version numbers have started over with v1).
 >
 > This Shape Shifter project contains code for separating different types of information in a single column to separate columns for ingesting to SEAD. These notes began as a duplicate of my notes from my own Shape Shifter project for this dataset, and are being edited to reflect the above linked dataset, starting on 2026-09-16. Any page in this section that was last updated prior to that date has not yet been edited to show the contents of this Shape Shifter project.
 
