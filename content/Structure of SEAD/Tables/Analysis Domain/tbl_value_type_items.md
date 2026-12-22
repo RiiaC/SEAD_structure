@@ -2,17 +2,17 @@
 publish: true
 permalink: /Structure of SEAD/Tables/Analysis Domain/tbl_value_type_items.md
 created: 2026-07-24T09:34:40.919Z
-modified: 2026-11-13T16:33:49.310Z
-published: 2026-11-13T16:33:49.310Z
+modified: 2026-12-21T14:23:36.727Z
+published: 2026-12-21T14:23:36.727Z
 table_name: tbl_value_type_items
 primary_key: "[[value_type_item_id]]"
 columns:
   - "[[description]]"
   - "[[name]]"
-connected_tables:
-  - "[[tbl_value_types]]"
 foreign_keys:
   - "[[value_type_id]]"
+connected_tables:
+  - "[[tbl_value_types]]"
 required: No
 role: classifier
 domain:
