@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity property_type.md
 created: 2026-09-15T10:31:11.804Z
-modified: 2026-09-24T05:44:37.379Z
-published: 2026-09-24T05:44:37.379Z
+modified: 2026-12-22T14:46:08.913Z
+published: 2026-12-22T14:46:08.913Z
 Entity_Name: property_type
 Type: Fixed Values
-Public_ID: property_type_id
+Public_ID: "[[property_type_id]]"
 columns:
   - "[[description]]"
   - "[[property_type_name]]"

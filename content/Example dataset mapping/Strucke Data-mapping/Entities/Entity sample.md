@@ -2,9 +2,9 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity sample.md
 created: 2026-09-17T15:32:52.387Z
-modified: 2026-12-18T14:47:34.790Z
-published: 2026-12-18T14:47:34.790Z
-Entity_Name: physical_samples
+modified: 2026-12-22T14:30:17.158Z
+published: 2026-12-22T14:30:17.158Z
+Entity_Name: sample
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
 Public_ID: "[[physical_sample_id]]"

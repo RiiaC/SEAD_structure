@@ -2,17 +2,17 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity sample_type.md
 created: 2026-11-03T13:45:44.167Z
-modified: 2026-11-04T13:32:32.473Z
-published: 2026-11-04T13:32:32.473Z
+modified: 2026-12-22T14:45:51.923Z
+published: 2026-12-22T14:45:51.923Z
 Entity_Name: sample_type
 Type: Fixed Values
-Public_ID: sample_type_id
+Public_ID: "[[sample_type_id]]"
 columns:
 Target_Entity:
 Local_Keys: []
 Remote_Keys:
 SEAD_table: "[[tbl_sample_types]]"
-status:
+status: in progress
 ---
 
 > [!info] We need to assign a sample type to each row in the dataset.

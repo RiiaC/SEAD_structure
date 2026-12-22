@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity master_dataset.md
 created: 2026-09-18T06:12:27.634Z
-modified: 2026-09-24T05:44:37.366Z
-published: 2026-09-24T05:44:37.366Z
+modified: 2026-12-22T14:46:16.964Z
+published: 2026-12-22T14:46:16.964Z
 Entity_Name: master_dataset
 Type: Fixed Values
-Public_ID: master_set_id
+Public_ID: "[[master_set_id]]"
 columns:
   - "[[biblio_id]]"
   - "[[business_key]]"

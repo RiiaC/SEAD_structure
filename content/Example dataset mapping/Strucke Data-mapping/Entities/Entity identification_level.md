@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity identification_level.md
 created: 2026-09-17T06:25:00.750Z
-modified: 2026-09-24T05:44:37.342Z
-published: 2026-09-24T05:44:37.342Z
+modified: 2026-12-22T14:46:58.484Z
+published: 2026-12-22T14:46:58.484Z
 Entity_Name: identification_level
 Type: Fixed Values
-Public_ID:
+Public_ID: "[[identification_level_id]]"
 columns:
   - "[[identification_level_name]]"
   - "[[indentification_level_abbrev]]"

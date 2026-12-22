@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity dating_lab.md
 created: 2026-09-15T10:31:11.707Z
-modified: 2026-09-29T08:19:17.881Z
-published: 2026-09-29T08:19:17.881Z
+modified: 2026-12-22T14:48:10.769Z
+published: 2026-12-22T14:48:10.769Z
 Entity_Name: dating_lab
 Type: Fixed Values
-Public_ID: dating_lab_id
+Public_ID: "[[dating_lab_id]]"
 columns:
   - "[[extracted_lab_prefix]]"
   - "[[manual_prefix]]"

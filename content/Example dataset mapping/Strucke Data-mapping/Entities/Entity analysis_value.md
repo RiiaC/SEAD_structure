@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-12-22T11:06:55.031Z
-published: 2026-12-22T11:06:55.031Z
+modified: 2026-12-22T14:49:04.395Z
+published: 2026-12-22T14:49:04.395Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
-Public_ID: analysis_value_id
+Public_ID: "[[analysis_value_id]]"
 columns:
   - "[[pMC_error]]"
   - "[[pMC_value]]"

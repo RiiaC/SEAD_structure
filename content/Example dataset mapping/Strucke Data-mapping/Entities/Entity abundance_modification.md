@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity abundance_modification.md
 created: 2026-09-15T10:31:11.627Z
-modified: 2026-11-12T08:31:50.563Z
-published: 2026-11-12T08:31:50.563Z
+modified: 2026-12-22T14:24:28.985Z
+published: 2026-12-22T14:24:28.985Z
 Entity_Name: abundance_modifications
 Type: Data (Derived)
 Source_entity: "[[Entity superabundance]]"
@@ -11,7 +11,7 @@ Public_ID: "[[abundance_modification_id]]"
 columns:
   - "[[abundance_key]]"
   - "[[modification_type]]"
-Target_Entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity modification_types|Entity modification_types]]"
+Target_Entity: "[[Entity modification_type|Entity modification_type]]"
 Local_Keys:
   - "[[modification_type]]"
 Remote_Keys:

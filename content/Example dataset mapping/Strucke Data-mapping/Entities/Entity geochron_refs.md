@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity geochron_refs.md
 created: 2026-09-15T10:31:11.732Z
-modified: 2026-12-18T09:59:03.366Z
-published: 2026-12-18T09:59:03.366Z
+modified: 2026-12-22T14:47:49.650Z
+published: 2026-12-22T14:47:49.650Z
 Entity_Name: geochron_refs
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity supergeochron|Entity supergeochron]]"
-Public_ID: test_id
+Public_ID: "[[geochron_ref_id]]"
 columns:
   - "[[full_reference]]"
   - "[[unique_row_identifer]]"

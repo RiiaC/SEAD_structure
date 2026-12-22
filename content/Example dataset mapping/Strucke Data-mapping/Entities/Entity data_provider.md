@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity data_provider.md
 created: 2026-10-27T11:56:04.629Z
-modified: 2026-12-11T09:52:15.896Z
-published: 2026-12-11T09:52:15.896Z
+modified: 2026-12-22T14:48:41.047Z
+published: 2026-12-22T14:48:41.047Z
 Entity_Name: data_providers
 Type:
 Source_entity:
-Public_ID: data_provider_id
+Public_ID: "[[data_provider_id]]"
 columns:
   - "[[contact_id]]"
   - "[[data_provider_code]]"

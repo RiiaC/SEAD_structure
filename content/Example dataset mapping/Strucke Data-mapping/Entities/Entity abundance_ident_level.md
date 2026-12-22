@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity abundance_ident_level.md
 created: 2026-09-17T06:04:01.507Z
-modified: 2026-09-24T05:44:37.242Z
-published: 2026-09-24T05:44:37.242Z
+modified: 2026-12-22T14:48:56.659Z
+published: 2026-12-22T14:48:56.659Z
 Entity_Name: abundance_ident_level
 Type: Data (Derived)
 Source_entity: "[[Entity superabundance|Entity superabundance]]"
-Public_ID: abundance_ident_level_id
+Public_ID: "[[abundance_ident_level_id]]"
 columns:
   - "[[abundance_key]]"
   - "[[material]]"

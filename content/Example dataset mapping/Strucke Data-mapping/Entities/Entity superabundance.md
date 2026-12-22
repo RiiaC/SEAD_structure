@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity superabundance.md
 created: 2026-09-15T10:31:11.849Z
-modified: 2026-11-12T08:31:05.200Z
-published: 2026-11-12T08:31:05.200Z
+modified: 2026-12-22T13:23:59.408Z
+published: 2026-12-22T13:23:59.408Z
 Entity_Name: superabundance
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -28,6 +28,8 @@ This one creates a bunch of new columns, some of which are just a single step to
 | [[material]]           | `element_name`, [[modification_type]]                                        |
 | `species`              | `species_1`, `species_2`, `species_3`, `species_4`, `species_5`, `species_6` |
 | `unique_row_identifer` | [[abundance_key]]                                                            |
+|                        |                                                                              |
+|                        |                                                                              |
 |                        |                                                                              |
 
 ## [[abundance_key]]

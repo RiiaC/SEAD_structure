@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity contact.md
 created: 2026-11-02T14:43:22.682Z
-modified: 2026-11-09T14:05:53.234Z
-published: 2026-11-09T14:05:53.234Z
+modified: 2026-12-22T14:49:10.630Z
+published: 2026-12-22T14:49:10.630Z
 Entity_Name: contact
 Type: Fixed Values
-Public_ID: contact_id
+Public_ID: "[[contact_id]]"
 columns:
   - "[[address_1]]"
   - "[[address_2]]"

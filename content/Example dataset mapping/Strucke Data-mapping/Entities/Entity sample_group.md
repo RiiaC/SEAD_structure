@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity sample_group.md
 created: 2026-09-21T05:17:11.019Z
-modified: 2026-11-16T12:46:45.982Z
-published: 2026-11-16T12:46:45.982Z
+modified: 2026-12-22T14:45:59.177Z
+published: 2026-12-22T14:45:59.177Z
 Entity_Name: sample_group
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
-Public_ID: sample_group_id
+Public_ID: "[[sample_group_id]]"
 columns:
   - "[[context_id]]"
   - "[[context_type]]"

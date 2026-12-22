@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity value_class.md
 created: 2026-09-15T10:31:11.881Z
-modified: 2026-12-16T06:58:12.986Z
-published: 2026-12-16T06:58:12.986Z
-Entity_Name:
+modified: 2026-12-22T14:44:20.503Z
+published: 2026-12-22T14:44:20.503Z
+Entity_Name: value_class
 Type:
-Public_ID:
+Public_ID: "[[value_class_id]]"
 Target_Entity:
 Local_Keys: []
 Remote_Keys:

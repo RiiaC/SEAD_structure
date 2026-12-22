@@ -2,9 +2,9 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity site_property.md
 created: 2026-09-15T10:31:11.835Z
-modified: 2026-12-07T05:56:03.476Z
-published: 2026-12-07T05:56:03.476Z
-Entity_Name: site
+modified: 2026-12-22T14:30:40.113Z
+published: 2026-12-22T14:30:40.113Z
+Entity_Name: site_property
 Type: Data (Derived)
 Source_entity: "[[Entity supersite|Entity supersite]]"
 Public_ID: "[[site_id]]"

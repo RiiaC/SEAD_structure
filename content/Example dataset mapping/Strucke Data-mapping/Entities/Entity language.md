@@ -2,11 +2,11 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity language.md
 created: 2026-09-15T10:31:11.745Z
-modified: 2026-09-24T05:44:37.318Z
-published: 2026-09-24T05:44:37.318Z
+modified: 2026-12-22T14:46:25.129Z
+published: 2026-12-22T14:46:25.129Z
 Entity_Name: language
 Type: Fixed Values
-Public_ID: language_id
+Public_ID: "[[language_id]]"
 columns:
   - "[[language_name_english]]"
   - "[[language_name_english]]"

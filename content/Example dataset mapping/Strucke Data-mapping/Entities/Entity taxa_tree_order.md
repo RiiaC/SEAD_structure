@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity taxa_tree_order.md
 created: 2026-09-24T07:01:49.473Z
-modified: 2026-09-24T07:02:05.308Z
-published: 2026-09-24T07:02:05.308Z
-Entity_Name:
+modified: 2026-12-22T14:44:14.281Z
+published: 2026-12-22T14:44:14.281Z
+Entity_Name: taxa_tree_order
 Type:
 Source_entity:
-Public_ID:
+Public_ID: "[[order_id]]"
 columns:
 Target_Entity:
 Local_Keys: []

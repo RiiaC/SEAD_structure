@@ -2,17 +2,17 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity submission.md
 created: 2026-12-03T08:21:41.090Z
-modified: 2026-12-22T13:23:55.584Z
-published: 2026-12-22T13:23:55.584Z
+modified: 2026-12-22T14:45:40.722Z
+published: 2026-12-22T14:45:40.722Z
 Entity_Name: submission
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
-Public_ID: submission_id
+Public_ID: "[[submission_id]]"
 columns:
   - "[[data_provider_id]]"
   - "[[submission_name]]"
   - "[[submission_state_id]]"
-Target_Entity: "[[Entity submission_state]]"
+Target_Entity: "[[Example dataset mapping/AFL Radiocarbon Data mapping/AFL Entities/Entity submission_state]]"
 Local_Keys:
   - "[[submission_state_id]]"
 Remote_Keys:

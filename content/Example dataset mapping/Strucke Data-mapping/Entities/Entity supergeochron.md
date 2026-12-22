@@ -2,12 +2,12 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity supergeochron.md
 created: 2026-09-15T10:31:11.857Z
-modified: 2026-11-13T17:02:00.818Z
-published: 2026-11-13T17:02:00.818Z
+modified: 2026-12-22T14:45:21.387Z
+published: 2026-12-22T14:45:21.387Z
 Entity_Name: supergeochron
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
-Public_ID: "[[transition_geochron_id]]"
+Public_ID: transition_geochron_id
 columns:
   - "[[Example dataset mapping/Strucke Data-mapping/columns/author]]"
   - "[[c14_age_bp]]"
