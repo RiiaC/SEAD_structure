@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/AFL Radiocarbon Data mapping/AFL Entities/Entity analysis_value.md
 created: 2026-12-17T12:04:52.515Z
-modified: 2026-12-21T13:34:15.793Z
-published: 2026-12-21T13:34:15.793Z
+modified: 2026-12-22T11:06:10.697Z
+published: 2026-12-22T11:06:10.697Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/AFL Radiocarbon Data mapping/AFL Entities/Entity datasheet|Entity datasheet]]"
@@ -43,9 +43,54 @@ status: complete
 > - Target: analysis\_entity
 > - Target: value\_class
 
-# YAML as of 2026-12-17
+# YAML as of 2026-12-22
 
 ````
-.
+name: analysis_value
+type: entity
+system_id: system_id
+keys: []
+columns:
+  - lab_nr
+  - r_t
+  - plus_minus_1
+public_id: analysis_value_id
+source: datasheet
+foreign_keys:
+  - entity: analysis_entity
+    local_keys:
+      - lab_nr
+    remote_keys:
+      - lab_nr
+    how: inner
+    constraints:
+      cardinality: many_to_one
+      allow_unmatched_right: true
+      require_unique_left: false
+      require_unique_right: false
+      allow_row_decrease: true
+  - entity: value_class
+    local_keys:
+      - value_type_name
+    remote_keys:
+      - name
+    how: inner
+    constraints:
+      cardinality: many_to_one
+      allow_unmatched_right: true
+      require_unique_left: false
+      require_unique_right: false
+      allow_row_decrease: true
+unnest:
+  id_vars:
+    - lab_nr
+  value_vars:
+    - R(t)
+    - R(t) error
+  var_name: value_type_name
+  value_name: analysis_value
+extra_columns:
+  R(t): '{r_t}'
+  R(t) error: '{plus_minus_1}'
 ```
 ````

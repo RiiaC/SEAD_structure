@@ -2,8 +2,8 @@
 publish: true
 permalink: /Example dataset mapping/Strucke Data-mapping/Entities/Entity analysis_value.md
 created: 2026-09-15T10:31:11.671Z
-modified: 2026-12-21T13:04:00.590Z
-published: 2026-12-21T13:04:00.590Z
+modified: 2026-12-22T11:06:55.031Z
+published: 2026-12-22T11:06:55.031Z
 Entity_Name: analysis_value
 Type: Data (Derived)
 Source_entity: "[[Example dataset mapping/Strucke Data-mapping/Entities/Entity datasheet|Entity datasheet]]"
@@ -34,8 +34,9 @@ The Unnest takes the two columns, [[pMC_value]] and [[pMC_error]] and "unpivots"
 | ID Variables             | _(columns to keep as is)_<br>Value Variables | _(columns to unpivot)_<br>Variable Name Column | _(name for the new column containing variable names)_<br>Value Name Column |
 | ------------------------ | -------------------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------- |
 | [[unique_row_identifer]] | [[pMC_value]], [[pMC_error]]                 | [[value_type_name]]                            | [[analysis_value]]                                                         |
+|                          |                                              |                                                |                                                                            |
 
-# YAML as of 2026-09-17
+# YAML as of 2026-12-22
 
 ```
 name: analysis_value
@@ -49,11 +50,11 @@ columns:
 public_id: analysis_value_id
 source: datasheet
 foreign_keys:
-  - entity: analysis_entity
+  - entity: value_class
     local_keys:
-      - unique_row_identifier
+      - value_class_code
     remote_keys:
-      - unique_row_identifier
+      - value_class_code
     how: inner
     constraints:
       cardinality: many_to_one
@@ -61,12 +62,11 @@ foreign_keys:
       require_unique_left: false
       require_unique_right: false
       allow_row_decrease: true
-      allow_unmatched_left: true
-  - entity: value_class
+  - entity: analysis_entity
     local_keys:
-      - value_type_name
+      - unique_row_identifier
     remote_keys:
-      - name
+      - unique_row_identifier
     how: inner
     constraints:
       cardinality: many_to_one
@@ -80,11 +80,8 @@ unnest:
   id_vars:
     - unique_row_identifier
   value_vars:
-    - pmc_value
     - pmc_error
-  var_name: value_type_name
+    - pmc_value
+  var_name: value_class_code
   value_name: analysis_value
-```
-
-```
 ```
